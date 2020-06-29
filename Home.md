@@ -1,4 +1,4 @@
-![](https://github.com/hammii/TeamToo/TeamTo-master/blob/master/TeamTo_Intro.png)
+![](TeamTo-master/TeamTo_Intro.png)
 
 ## Contents
 
